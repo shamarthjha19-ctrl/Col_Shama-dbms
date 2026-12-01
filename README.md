@@ -51,3 +51,4 @@ pip install psycopg2-binary && PGDATABASE=p6_smart_parking python app/parking_ga
 mongosh nosql/mongo_parking_events.js
 ```
 # Col_Shama-dbms
+# Col_Shama-dbms
